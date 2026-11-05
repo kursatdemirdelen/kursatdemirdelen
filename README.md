@@ -1,158 +1,61 @@
 <div align="center">
 
-### Frontend Developer · UI Enthusiast · Car Culture Lover
+# Ahmet Kürşat Demirdelen
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&width=640&lines=Building+modern+web+experiences;TypeScript+%7C+React+%7C+Next.js;Craft+%26+performance+first;Always+learning%2C+always+shipping" alt="Typing SVG" />
+**Software Engineer** · Mersin, Türkiye
 
-<p align="center">
-  <a href="https://ahmetkursat.com"><img src="https://img.shields.io/badge/Website-0EA5E9?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website"/></a>
-  <a href="https://www.linkedin.com/in/kursatdemirdelen/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://github.com/kursatdemirdelen"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="mailto:kursatdd7@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-</p>
+React, Next.js, TypeScript, Supabase
 
-</div>
-
----
-
-## About Me
-
-I'm **Ahmet Kürşat Demirdelen**, a frontend developer based in **Mersin, Turkey**. I build user-friendly, high-performance, and visually strong web apps with modern UI craft.
-
-Day to day I ship with **React**, **Next.js**, **TypeScript**, and REST / .NET APIs. Outside of work: car culture, side projects, and sharpening UI details.
-
-```typescript
-const kursat = {
-  name: "Ahmet Kürşat Demirdelen",
-  role: "Frontend Developer",
-  location: "Mersin, Turkey",
-  website: "https://ahmetkursat.com",
-  experience: "4+",
-  focus: ["Next.js", "TypeScript", "UI craft & performance"],
-  interests: ["Web Development", "Car Culture", "Open Source"],
-  funFact: "Good design is invisible until it's missing",
-}
-```
-
-<div align="center">
-
-### What I Do
-
-**Pixel-aware interfaces** that feel natural to use  
-**Performance-minded** delivery for fast experiences  
-**Responsive layouts** that hold up on every screen  
-**Clean, maintainable code** that scales with the product
+<a href="https://ahmetkursat.com"><img src="https://img.shields.io/badge/Website-0EA5E9?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website"/></a>
+<a href="https://ahmetkursat.com/cv"><img src="https://img.shields.io/badge/CV-181717?style=for-the-badge&logo=readme&logoColor=white" alt="CV"/></a>
+<a href="https://www.linkedin.com/in/kursatdemirdelen/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:kursatdd7@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 </div>
 
 ---
 
-## Tech Stack
+## English
 
-<div align="center">
+I'm a software engineer at İntellium. For more than four years I've been building web products with React, Next.js and TypeScript, from the interface to the data behind it. I care about speed, accessibility and code that stays readable.
 
-### Languages & Frameworks
+Outside of work I build side projects, take photos, and spend a lot of time around cars and motorcycles. Some of those photos are on my site, under [Kadraj](https://ahmetkursat.com/kadraj).
 
-<img src="https://skillicons.dev/icons?i=typescript,javascript,react,nextjs,redux,html,css&theme=dark" alt="Languages & Frameworks" />
+## Türkçe
 
-### UI & Motion
+İntellium'da yazılım mühendisiyim. Dört yılı aşkın süredir React, Next.js ve TypeScript ile web ürünleri geliştiriyorum: arayüzden arkasındaki veriye kadar. Hız, erişilebilirlik ve okunabilir kod benim için işin parçası.
 
-<img src="https://skillicons.dev/icons?i=tailwind,vite,figma&theme=dark" alt="UI & Motion" />
-
-### Data & APIs
-
-<img src="https://skillicons.dev/icons?i=postgres,supabase&theme=dark" alt="Data & APIs" />
-
-### Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,vercel,vscode&theme=dark" alt="Tools" />
-
-</div>
-
-**Also in daily use:** Zustand · shadcn/ui · Ant Design · Radix UI · Framer Motion · Vitest · i18n · SEO
+İş dışında kendi projelerimle uğraşıyor, fotoğraf çekiyor, arabaların ve motosikletlerin etrafında vakit geçiriyorum. Çektiklerimin bir kısmı sitemde, [Kadraj](https://ahmetkursat.com/kadraj) bölümünde.
 
 ---
 
-## Featured Projects
+## Stack
 
 <div align="center">
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### [Cult of Drive](https://cultofdrive.com)
-
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/Tailwind-38B2AC?style=flat&logo=tailwind-css&logoColor=white" />
-<img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=flat&logo=framer&logoColor=white" />
-
-Community platform for automotive enthusiasts — garage, marketplace, profiles, and admin tools.
-
-**Live:** [cultofdrive.com](https://cultofdrive.com)
-
-</td>
-<td width="50%" valign="top">
-
-### [Roadside Assistance Template](https://github.com/kursatdemirdelen/roadside-assistance-nextjs-template)
-
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/i18n-26A69A?style=flat&logo=i18next&logoColor=white" />
-<img src="https://img.shields.io/badge/SEO-47A248?style=flat&logo=google&logoColor=white" />
-
-Multilingual business site template — fast, SEO-ready, conversion-focused.
-
-**Live:** [Demo](https://roadside-assistance-nextjs-template.vercel.app)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [Personal Site Template](https://github.com/kursatdemirdelen/nextjs-personal-site-template)
-
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/Tailwind-38B2AC?style=flat&logo=tailwind-css&logoColor=white" />
-
-Clean developer portfolio template — multilingual, motion, performance-first.
-
-**Live:** [Demo](https://nextjs-personal-site-template.vercel.app)
-
-</td>
-<td width="50%" valign="top">
-
-### [Enterprise Fleet System](https://github.com/kursatdemirdelen/enterprise-fleet-system)
-
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black" />
-
-Fleet operations frontend — vehicles, drivers, maintenance, and reporting flows.
-
-</td>
-</tr>
-</table>
-
-<p>
-  <a href="https://ahmetkursat.com">
-    <img src="https://img.shields.io/badge/View_Portfolio-0EA5E9?style=for-the-badge&logo=google-chrome&logoColor=white" alt="View Portfolio" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/kursatdemirdelen?tab=repositories">
-    <img src="https://img.shields.io/badge/All_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="View All Projects" />
-  </a>
-</p>
+<img src="https://skillicons.dev/icons?i=typescript,javascript,react,nextjs,tailwind,nodejs,postgres,supabase,docker,git,vercel,figma&theme=dark" alt="Stack" />
 
 </div>
+
+Also: shadcn/ui · Radix UI · Framer Motion · Zustand · Vitest · Playwright · i18n · SEO · accessibility
+
+---
+
+## Selected work
+
+| Project | What it is |
+|---|---|
+| [Cult of Drive](https://cultofdrive.com) | Community platform for car enthusiasts: garages, marketplace, profiles, admin. Next.js, TypeScript, Supabase. |
+| [Car Parts Shop](https://github.com/kursatdemirdelen/car-parts-shop) | Fitment-first auto parts store prototype: OEM search, vehicle picker, VIN decoder, admin panel. |
+| [Enterprise Fleet System](https://github.com/kursatdemirdelen/enterprise-fleet-system) | Fleet operations app: vehicles, drivers, maintenance, reports. |
+| [Addash](https://github.com/kursatdemirdelen/addash-template) | Open-source admin dashboard starter: Next.js 16, Tailwind v4, 5 themes, type-safe i18n. |
+| [Roadside Assistance Template](https://github.com/kursatdemirdelen/roadside-assistance-nextjs-template) | Open-source multilingual site template for towing and roadside businesses. |
+
+More on [ahmetkursat.com/projects](https://ahmetkursat.com/projects).
 
 ---
 
 <div align="center">
-
-### *"Clean code, sharp UI, and a passion for building things that matter."*
 
 **[ahmetkursat.com](https://ahmetkursat.com)**
 
