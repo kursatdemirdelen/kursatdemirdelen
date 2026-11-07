@@ -37,7 +37,7 @@ Outside of work I build side projects, take photos, and spend a lot of time arou
 
 </div>
 
-Also: shadcn/ui · Radix UI · Framer Motion · Zustand · Vitest · Playwright · i18n · SEO · accessibility
+Also: shadcn/ui · Radix UI · Bootstrap · SCSS · Framer Motion · Zustand · Vite · C# / ASP.NET · JWT auth · GitHub Actions · Vitest · Playwright · i18n · SEO · accessibility · Agile / Scrum
 
 ---
 
