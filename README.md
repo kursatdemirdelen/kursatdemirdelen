@@ -29,6 +29,21 @@ Outside of work I build side projects, take photos, and spend a lot of time arou
 
 ---
 
+## Selected work
+
+| Project | What it is |
+|---|---|
+| [Cult of Drive](https://cultofdrive.com) | Community platform for car enthusiasts: garages, marketplace, profiles, admin. Next.js, TypeScript, PostgreSQL. |
+| [Release Toolkit](https://github.com/kursatdemirdelen/release-toolkit) | Open-source CLI on npm: one JSON file into a release-note PDF and GitHub release text. |
+| [Car Parts Shop](https://github.com/kursatdemirdelen/car-parts-shop) | Fitment-first auto parts store prototype: OEM search, vehicle picker, VIN decoder, admin panel. |
+| [Enterprise Fleet System](https://github.com/kursatdemirdelen/enterprise-fleet-system) | Demo fleet management app on sample data: vehicles, drivers, maintenance, reports. |
+| [Addash](https://github.com/kursatdemirdelen/addash-template) | Open-source admin dashboard starter: Next.js 16, Tailwind v4, 5 themes, type-safe i18n. |
+| [Roadside Assistance Template](https://github.com/kursatdemirdelen/roadside-assistance-nextjs-template) | Open-source multilingual site template for towing and roadside businesses. |
+
+More on [ahmetkursat.com/projects](https://ahmetkursat.com/projects).
+
+---
+
 ## Stack
 
 <div align="center">
@@ -38,21 +53,6 @@ Outside of work I build side projects, take photos, and spend a lot of time arou
 </div>
 
 Also: shadcn/ui · Radix UI · Bootstrap · SCSS · Framer Motion · Zustand · Vite · C# / ASP.NET · JWT auth · GitHub Actions · Vitest · Playwright · i18n · SEO · accessibility · Agile / Scrum
-
----
-
-## Selected work
-
-| Project | What it is |
-|---|---|
-| [Cult of Drive](https://cultofdrive.com) | Community platform for car enthusiasts: garages, marketplace, profiles, admin. Next.js, TypeScript, PostgreSQL. |
-| [Release Toolkit](https://github.com/kursatdemirdelen/release-toolkit) | Open-source CLI on npm: one JSON file into a release-note PDF and GitHub release text. |
-| [Car Parts Shop](https://github.com/kursatdemirdelen/car-parts-shop) | Fitment-first auto parts store prototype: OEM search, vehicle picker, VIN decoder, admin panel. |
-| [Enterprise Fleet System](https://github.com/kursatdemirdelen/enterprise-fleet-system) | Fleet operations app: vehicles, drivers, maintenance, reports. |
-| [Addash](https://github.com/kursatdemirdelen/addash-template) | Open-source admin dashboard starter: Next.js 16, Tailwind v4, 5 themes, type-safe i18n. |
-| [Roadside Assistance Template](https://github.com/kursatdemirdelen/roadside-assistance-nextjs-template) | Open-source multilingual site template for towing and roadside businesses. |
-
-More on [ahmetkursat.com/projects](https://ahmetkursat.com/projects).
 
 ---
 
